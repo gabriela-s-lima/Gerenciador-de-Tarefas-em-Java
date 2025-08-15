@@ -5,11 +5,11 @@ Um sistema completo de gerenciamento de tarefas desenvolvido em Java com interfa
 ## ✨ Funcionalidades
 
 - **🆕 Criar Tarefas** - Adicionar novas tarefas com título, descrição e prioridade
-- **�� Listar Tarefas** - Visualizar todas as tarefas cadastradas
-- **�� Buscar Tarefas** - Encontrar tarefas específicas por ID
+- **📜 Listar Tarefas** - Visualizar todas as tarefas cadastradas
+- **🔎 Buscar Tarefas** - Encontrar tarefas específicas por ID
 - **✏️ Atualizar Tarefas** - Modificar informações de tarefas existentes
-- **��️ Excluir Tarefas** - Remover tarefas do sistema
-- **�� Persistência Automática** - Salva dados automaticamente em arquivo JSON
+- **❌ Excluir Tarefas** - Remover tarefas do sistema
+- **💾 Persistência Automática** - Salva dados automaticamente em arquivo JSON
 - **📊 Estatísticas** - Contadores de tarefas pendentes e concluídas
 
 ## 🏗️ Estrutura do Projeto
@@ -35,7 +35,7 @@ Cada tarefa possui os seguintes atributos:
 - **Data de Conclusão** - Data e hora de conclusão (quando aplicável)
 - **Prioridade** - Nível de 1 a 5 (1 = baixa, 5 = alta)
 
-## Como Executar
+## ▶️ Como Executar
 
 ### Pré-requisitos
 - Java JDK 8 ou superior
