@@ -1,9 +1,6 @@
 # 📋 Gerenciador de Tarefas
 
----
-
 Um sistema completo de gerenciamento de tarefas desenvolvido em Java com interface de console, operações CRUD completas e persistência de dados em arquivo JSON.
----
 
 ## ✨ Funcionalidades
 
@@ -14,8 +11,6 @@ Um sistema completo de gerenciamento de tarefas desenvolvido em Java com interfa
 - **��️ Excluir Tarefas** - Remover tarefas do sistema
 - **�� Persistência Automática** - Salva dados automaticamente em arquivo JSON
 - **📊 Estatísticas** - Contadores de tarefas pendentes e concluídas
-
----
 
 ## 🏗️ Estrutura do Projeto
 
@@ -28,8 +23,6 @@ Um sistema completo de gerenciamento de tarefas desenvolvido em Java com interfa
 │ └── gson-2.10.1.jar # Biblioteca para manipulação JSON
 └── tarefas.json # Arquivo de dados (criado automaticamente)`
 
----
-
 ## 🎯 Características das Tarefas
 
 Cada tarefa possui os seguintes atributos:
@@ -40,8 +33,6 @@ Cada tarefa possui os seguintes atributos:
 - **Data de Criação** - Data e hora de criação automática
 - **Data de Conclusão** - Data e hora de conclusão (quando aplicável)
 - **Prioridade** - Nível de 1 a 5 (1 = baixa, 5 = alta)
-
----
 
 ## Como Executar
 
@@ -55,7 +46,6 @@ Cada tarefa possui os seguintes atributos:
 3. Execute a classe `GerenciadorTarefas.java`
 4. Use o menu numérico para navegar pelas opções
 
----
 
 ## 📱 Interface do Sistema
 ```
@@ -68,16 +58,12 @@ Cada tarefa possui os seguintes atributos:
 6. Salvar tarefas
 0. Sair
 ```
----
-
 ## 💾 Persistência de Dados
 
 - **Formato:** Arquivo JSON (`tarefas.json`)
 - **Salvamento Automático:** Após cada operação de criação, atualização ou exclusão
 - **Carregamento Automático:** Ao iniciar o programa
 - **Localização:** Raiz do projeto
-
----
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -86,8 +72,6 @@ Cada tarefa possui os seguintes atributos:
 - **Gson** - Biblioteca para manipulação de arquivos JSON
 - **Scanner** - Leitura de entrada do usuário via console
 - **LocalDateTime** - Manipulação de datas e horários
-
----
 
 ## 📁 Estrutura das Classes
 
@@ -104,8 +88,6 @@ Cada tarefa possui os seguintes atributos:
 - Interface principal com menu interativo
 - Validação de entrada de dados
 - Integração com a lógica de negócio
-
----
 
 ## 🔧 Operações CRUD
 
@@ -129,8 +111,6 @@ Cada tarefa possui os seguintes atributos:
 - Confirmação de operação
 - Salvamento automático após exclusão
 
----
-
 ## 📊 Funcionalidades Extras
 
 - **Contadores automáticos** de tarefas totais, pendentes e concluídas
@@ -138,8 +118,6 @@ Cada tarefa possui os seguintes atributos:
 - **Tratamento de erros** com mensagens informativas
 - **Interface responsiva** com feedback visual
 - **Persistência robusta** com tratamento de exceções
-
----
 
 ## 👨‍💻 Autor
 
@@ -149,8 +127,6 @@ Desenvolvido como projeto de estudo em Java com foco em:
 - Persistência de dados
 - Interface de console
 - Operações CRUD
-
----
 
 ⭐ **Se este projeto te ajudou, considere dar uma estrela!**
 
