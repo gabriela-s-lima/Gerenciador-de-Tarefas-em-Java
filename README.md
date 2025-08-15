@@ -13,7 +13,7 @@ Um sistema completo de gerenciamento de tarefas desenvolvido em Java com interfa
 - **📊 Estatísticas** - Contadores de tarefas pendentes e concluídas
 
 ## 🏗️ Estrutura do Projeto
-
+```
 GerenciadorTarefas/
 ├── src/
 │ ├── Tarefa.java # Modelo da tarefa
@@ -22,6 +22,7 @@ GerenciadorTarefas/
 ├── lib/
 │ └── gson-2.10.1.jar # Biblioteca para manipulação JSON
 └── tarefas.json # Arquivo de dados (criado automaticamente)
+```
 
 ## 🎯 Características das Tarefas
 
