@@ -14,14 +14,14 @@ Um sistema completo de gerenciamento de tarefas desenvolvido em Java com interfa
 
 ## 🏗️ Estrutura do Projeto
 
-`GerenciadorTarefas/
+GerenciadorTarefas/
 ├── src/
 │ ├── Tarefa.java # Modelo da tarefa
 │ ├── GerenciadorTarefasLogic.java # Lógica de negócio e persistência
 │ └── GerenciadorTarefas.java # Menu principal e interface
 ├── lib/
 │ └── gson-2.10.1.jar # Biblioteca para manipulação JSON
-└── tarefas.json # Arquivo de dados (criado automaticamente)`
+└── tarefas.json # Arquivo de dados (criado automaticamente)
 
 ## 🎯 Características das Tarefas
 
